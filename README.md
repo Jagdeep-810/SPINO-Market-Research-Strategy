@@ -1,0 +1,1 @@
+# SPINO-Market-Research-Strategy
